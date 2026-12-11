@@ -9,6 +9,7 @@
 <br/>
 
 ![Buenos Aires](https://img.shields.io/badge/📍_Buenos_Aires-Argentina-6d28d9?style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-szpektor.vercel.app-e0115f?style=for-the-badge)](https://szpektor.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-matias--szpektor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matias-szpektor)
 ![UdeSA](https://img.shields.io/badge/UdeSA-AI_Engineering-06b6d4?style=for-the-badge)
 ![UBA](https://img.shields.io/badge/UBA-Computer_Science-0f172a?style=for-the-badge)
@@ -217,6 +218,7 @@ An RC drift car covered in **addressable NeoPixel LEDs**, with a custom desktop/
 
 ### 💬 Let's build something
 
+[![Portfolio](https://img.shields.io/badge/🌐_See_my_portfolio-e0115f?style=for-the-badge)](https://szpektor.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matias-szpektor)
 
 </div>
@@ -234,6 +236,7 @@ Curso en simultáneo **Ingeniería en Inteligencia Artificial** (UdeSA) y **Lice
 
 **Reconocimientos:** OIA puesto 20 nacional (2024) · reconocimiento NASA Space Apps 2025 · final nacional de la Olimpiada de Matemática y Literatura (2024).
 **Liderazgo:** Madrij en Sociedad Hebraica Argentina; ex presidente de BBYO Argentina.
+**Portfolio:** [szpektor.vercel.app](https://szpektor.vercel.app)
 
 </details>
 
